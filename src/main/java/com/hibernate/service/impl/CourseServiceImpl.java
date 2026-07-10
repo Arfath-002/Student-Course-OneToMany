@@ -28,7 +28,7 @@ public class CourseServiceImpl implements CourseService {
 
     @Override
     public CourseDTO findCourseWithStudent(int courseID) throws CourseNotFoundException {
-        Course course=courseRepository.findCourse(courseID);
+        Course course=courseRepository.findCourseWithStudent(courseID);
         if(Objects.isNull(course)){
             throw new CourseNotFoundException("course not found");
         }
